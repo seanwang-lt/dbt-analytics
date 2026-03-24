@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: rp_postgresql # 來源名稱（你自己取的暱稱）
+    database: lt-data-warehouse
+    schema: rp_prod_postgresql # Stitch 存放資料的 Dataset
+    tables:
+      - name: transactions # 原始表名
