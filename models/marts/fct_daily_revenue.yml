@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: fct_daily_revenue
+    columns:
+      - name: total_amount
+        tests:
+          - not_null
+          

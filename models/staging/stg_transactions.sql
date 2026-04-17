@@ -8,7 +8,7 @@ with source as (
 
 renamed as (
     select
-        id as transaction_id,  -- 這邊可以順便把欄位名稱改成你喜歡的格式
+        id,  -- 這邊可以順便把欄位名稱改成你喜歡的格式
         transaction_type,
         data.plan_id,
         (data.amount_in_cents)/100 amount,
