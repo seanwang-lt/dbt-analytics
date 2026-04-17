@@ -6,7 +6,7 @@ with raw_data as (
     
     {% if is_incremental() %}
     -- 增量過濾：只拿比目前現有資料更新的
-    where created_at >= (select max(revenue_date) from {{ this }})
+    where date(created_at) >= (select max(revenue_date) from {{ this }})
     {% endif %}
 ),
 
