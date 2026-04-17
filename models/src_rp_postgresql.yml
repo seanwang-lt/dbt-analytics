@@ -6,3 +6,6 @@ sources:
     schema: rp_prod_postgresql # Stitch 存放資料的 Dataset
     tables:
       - name: transactions # 原始表名
+      - name: users # 原始表名
+      - name: subscriptions # 原始表名
+
