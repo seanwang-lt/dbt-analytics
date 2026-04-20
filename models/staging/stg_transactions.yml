@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    columns:
+      - name: plan_id
+        tests:
+          - not_null:
+              config:
+                where: "transaction_type = 'purchase'"
+
+      - name: amount
+        tests:
+          - not_null:
+              config:
+                where: "transaction_type = 'purchase'"
+
+      - name: description
+        tests:
+          - not_null:
+              config:
+                where: "transaction_type = 'purchase'"
